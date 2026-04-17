@@ -1,0 +1,14 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include"biblio.h"
+
+
+
+
+int main(){
+    
+    int tam=12, f=-1;
+    volu cadastro;
+    cadastro=malloc(tam*sizeof(volu));
+    menu(cadastro, f);
+}
